@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 3 | 1 | 2 | 0 | 3 |
-| last60d | 2026-09-29 | 16 | 321 | 1 | 207 | 1 | 322 |
-| 90d | 2026-08-30 | 19 | 525 | 1 | 277 | 1 | 533 |
-| last180d | 2026-06-01 | 22 | 533 | 1 | 278 | 1 | 546 |
-| 360d | 2025-12-03 | 70 | 567 | 1 | 285 | 1 | 883 |
-| last720d | 2024-12-08 | 70 | 567 | 1 | 285 | 1 | 884 |
+| 30d | 2026-10-30 | 0 | 3 | 1 | 2 | 0 | 0 |
+| last60d | 2026-09-30 | 16 | 277 | 1 | 169 | 1 | 0 |
+| 90d | 2026-08-31 | 19 | 525 | 1 | 277 | 1 | 0 |
+| last180d | 2026-06-02 | 22 | 532 | 1 | 278 | 1 | 0 |
+| 360d | 2025-12-04 | 70 | 567 | 1 | 285 | 1 | 0 |
+| last720d | 2024-12-09 | 70 | 567 | 1 | 285 | 1 | 884 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for datui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:15:48Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:10:04Z._
