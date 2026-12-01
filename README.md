@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 70 · **Merged PRs**: 567 · **Open PRs**: 1 · **Closed issues**: 285 · **Open issues**: 1 · **Commits**: 884
+- **Releases**: 70 · **Merged PRs**: 567 · **Open PRs**: 17 · **Closed issues**: 285 · **Open issues**: 1 · **Commits**: 884
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 3 | 1 | 1 | 0 | 2 |
-| last60d | 2026-10-01 | 16 | 217 | 1 | 121 | 1 | 86 |
-| 90d | 2026-09-01 | 19 | 525 | 1 | 277 | 1 | 533 |
-| last180d | 2026-06-03 | 21 | 532 | 1 | 278 | 1 | 538 |
-| 360d | 2025-12-05 | 70 | 567 | 1 | 285 | 1 | 883 |
-| last720d | 2024-12-10 | 70 | 567 | 1 | 285 | 1 | 884 |
+| 30d | 2026-11-01 | 0 | 2 | 17 | 1 | 0 | 2 |
+| last60d | 2026-10-02 | 16 | 174 | 17 | 71 | 1 | 86 |
+| 90d | 2026-09-02 | 19 | 525 | 17 | 277 | 1 | 533 |
+| last180d | 2026-06-04 | 21 | 531 | 17 | 278 | 1 | 538 |
+| 360d | 2025-12-06 | 70 | 567 | 17 | 285 | 1 | 883 |
+| last720d | 2024-12-11 | 70 | 567 | 17 | 285 | 1 | 884 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for datui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:06:13Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:04:09Z._
