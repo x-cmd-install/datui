@@ -20,7 +20,7 @@ Total: **332,972** lines of code across **653** files in the top 5 languages.
 |----------|-----:|---------:|-------:|------:|
 | Rust | 321,083 | 9,964 | 20,574 | 591 |
 | Python | 7,714 | 357 | 1,145 | 27 |
-| Toml | 1,610 | 338 | 202 | 19 |
+| Toml | 1,610 | 336 | 202 | 19 |
 | Svg | 1,040 | 0 | 0 | 10 |
 | Sh | 863 | 126 | 63 | 6 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.4.15` (2026-10-25)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-12-07
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 140 · **Forks**: 6 · **Open issues**: 286 · **Contributors**: 4
+- **Stars**: 140 · **Forks**: 6 · **Open issues**: 287 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 70 · **Merged PRs**: 567 · **Open PRs**: 17 · **Closed issues**: 285 · **Open issues**: 1 · **Commits**: 884
+- **Releases**: 70 · **Merged PRs**: 569 · **Open PRs**: 7 · **Closed issues**: 286 · **Open issues**: 1 · **Commits**: 886
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 2 | 17 | 1 | 0 | 0 |
-| last60d | 2026-10-07 | 14 | 82 | 17 | 14 | 1 | 0 |
-| 90d | 2026-09-07 | 19 | 523 | 17 | 277 | 1 | 0 |
-| last180d | 2026-06-09 | 20 | 528 | 17 | 278 | 1 | 0 |
-| 360d | 2025-12-11 | 70 | 567 | 17 | 285 | 1 | 0 |
-| last720d | 2024-12-16 | 70 | 567 | 17 | 285 | 1 | 884 |
+| 30d | 2026-11-08 | 0 | 4 | 7 | 1 | 1 | 3 |
+| last60d | 2026-10-09 | 11 | 65 | 7 | 8 | 1 | 48 |
+| 90d | 2026-09-09 | 19 | 490 | 7 | 278 | 1 | 464 |
+| last180d | 2026-06-11 | 20 | 530 | 7 | 279 | 1 | 540 |
+| 360d | 2025-12-13 | 70 | 569 | 7 | 286 | 1 | 885 |
+| last720d | 2024-12-18 | 70 | 569 | 7 | 286 | 1 | 886 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for datui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:17:03Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:51:34Z._
