@@ -2,8 +2,8 @@
   srcname: datui-bin
   binname: datui-bin
   visiblename: datui-bin
-  version: 0.4.15
-  origversion: 0.4.15-1
+  version: 0.5.0
+  origversion: 0.5.0-1
   status: newest
   summary: 'Explore tabular data in your terminal: Parquet, CSV, JSON and more'
   maintainers:
@@ -16,7 +16,7 @@
   visiblename: databases/datui
   version: 0.4.15
   origversion: null
-  status: newest
+  status: outdated
   summary: Data exploration in the terminal
   maintainers:
     - olgeni@freebsd.org
