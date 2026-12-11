@@ -14,13 +14,13 @@ x install datui
 
 ## Code insight
 
-Total: **345,394** lines of code across **667** files in the top 5 languages.
+Total: **346,120** lines of code across **675** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 324,022 | 9,973 | 20,687 | 595 |
 | Toml | 10,675 | 338 | 783 | 27 |
-| Python | 8,132 | 368 | 1,208 | 29 |
+| Python | 8,793 | 387 | 1,350 | 37 |
 | Svg | 1,040 | 0 | 0 | 10 |
 | Sh | 863 | 126 | 63 | 6 |
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.5.0` (2026-12-09)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 - **Assets in release**: 17
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 71 · **Merged PRs**: 575 · **Open PRs**: 1 · **Closed issues**: 287 · **Open issues**: 0 · **Commits**: 892
+- **Releases**: 71 · **Merged PRs**: 582 · **Open PRs**: 0 · **Closed issues**: 287 · **Open issues**: 0 · **Commits**: 899
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 10 | 1 | 2 | 0 | 9 |
-| last60d | 2026-10-11 | 9 | 58 | 1 | 8 | 0 | 54 |
-| 90d | 2026-09-11 | 18 | 482 | 1 | 278 | 0 | 470 |
-| last180d | 2026-06-13 | 21 | 536 | 1 | 280 | 0 | 546 |
-| 360d | 2025-12-15 | 71 | 575 | 1 | 287 | 0 | 891 |
-| last720d | 2024-12-20 | 71 | 575 | 1 | 287 | 0 | 892 |
+| 30d | 2026-11-11 | 1 | 16 | 0 | 2 | 0 | 16 |
+| last60d | 2026-10-12 | 9 | 65 | 0 | 8 | 0 | 61 |
+| 90d | 2026-09-12 | 17 | 489 | 0 | 278 | 0 | 477 |
+| last180d | 2026-06-14 | 21 | 543 | 0 | 280 | 0 | 553 |
+| 360d | 2025-12-16 | 71 | 582 | 0 | 287 | 0 | 898 |
+| last720d | 2024-12-21 | 71 | 582 | 0 | 287 | 0 | 899 |
 
 ## Release assets
 
@@ -87,6 +87,10 @@ Lowest-scoring checks:
 | [SHA256SUMS](https://github.com/derekwisong/datui/releases/download/v0.5.0/SHA256SUMS) | 1.5 KiB | `other` |
 | [SHA256SUMS.sigstore.json](https://github.com/derekwisong/datui/releases/download/v0.5.0/SHA256SUMS.sigstore.json) | 10.0 KiB | `other` |
 
+## Distribution status
+
+Reported by **2** distros on [repology.org](https://repology.org/project/datui). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for datui lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `datui` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +100,4 @@ Install metadata for datui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:16:50Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:34:22Z._
