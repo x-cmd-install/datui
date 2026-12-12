@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-Data Exploration in the Terminal
+Browse and query Parquet, CSV, and more in your terminal, including Parquet on S3.
 
 [![x-cmd/install — datui Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/datui.svg)](https://x-cmd.com/install/datui)
 
@@ -14,13 +14,13 @@ x install datui
 
 ## Code insight
 
-Total: **346,120** lines of code across **675** files in the top 5 languages.
+Total: **346,208** lines of code across **675** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 324,022 | 9,973 | 20,687 | 595 |
-| Toml | 10,675 | 338 | 783 | 27 |
-| Python | 8,793 | 387 | 1,350 | 37 |
+| Toml | 10,676 | 338 | 783 | 27 |
+| Python | 8,847 | 386 | 1,353 | 37 |
 | Svg | 1,040 | 0 | 0 | 10 |
 | Sh | 863 | 126 | 63 | 6 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.5.0` (2026-12-09)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-12
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 140 · **Forks**: 6 · **Open issues**: 287 · **Contributors**: 4
+- **Stars**: 140 · **Forks**: 6 · **Open issues**: 288 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 71 · **Merged PRs**: 582 · **Open PRs**: 0 · **Closed issues**: 287 · **Open issues**: 0 · **Commits**: 899
+- **Releases**: 71 · **Merged PRs**: 585 · **Open PRs**: 0 · **Closed issues**: 287 · **Open issues**: 1 · **Commits**: 902
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 16 | 0 | 2 | 0 | 16 |
-| last60d | 2026-10-12 | 9 | 65 | 0 | 8 | 0 | 61 |
-| 90d | 2026-09-12 | 17 | 489 | 0 | 278 | 0 | 477 |
-| last180d | 2026-06-14 | 21 | 543 | 0 | 280 | 0 | 553 |
-| 360d | 2025-12-16 | 71 | 582 | 0 | 287 | 0 | 898 |
-| last720d | 2024-12-21 | 71 | 582 | 0 | 287 | 0 | 899 |
+| 30d | 2026-11-12 | 1 | 19 | 0 | 2 | 1 | 19 |
+| last60d | 2026-10-13 | 9 | 65 | 0 | 8 | 1 | 64 |
+| 90d | 2026-09-13 | 17 | 487 | 0 | 276 | 1 | 480 |
+| last180d | 2026-06-15 | 21 | 546 | 0 | 280 | 1 | 556 |
+| 360d | 2025-12-17 | 71 | 585 | 0 | 287 | 1 | 901 |
+| last720d | 2024-12-22 | 71 | 585 | 0 | 287 | 1 | 902 |
 
 ## Release assets
 
@@ -87,10 +87,6 @@ Lowest-scoring checks:
 | [SHA256SUMS](https://github.com/derekwisong/datui/releases/download/v0.5.0/SHA256SUMS) | 1.5 KiB | `other` |
 | [SHA256SUMS.sigstore.json](https://github.com/derekwisong/datui/releases/download/v0.5.0/SHA256SUMS.sigstore.json) | 10.0 KiB | `other` |
 
-## Distribution status
-
-Reported by **2** distros on [repology.org](https://repology.org/project/datui). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for datui lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `datui` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +96,4 @@ Install metadata for datui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:34:22Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:34:38Z._

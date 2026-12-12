@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-Data Exploration in the Terminal
+Browse and query Parquet, CSV, and more in your terminal, including Parquet on S3.
 
 [![x-cmd/install — datui Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/datui.svg?lang=zh)](https://x-cmd.com/install/datui)
 
@@ -14,13 +14,13 @@ x install datui
 
 ## 代码洞察
 
-合计: **346,120** 行代码（覆盖前 5 种语言、共 **675** 个文件）。
+合计: **346,208** 行代码（覆盖前 5 种语言、共 **675** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Rust | 324,022 | 9,973 | 20,687 | 595 |
-| Toml | 10,675 | 338 | 783 | 27 |
-| Python | 8,793 | 387 | 1,350 | 37 |
+| Toml | 10,676 | 338 | 783 | 27 |
+| Python | 8,847 | 386 | 1,353 | 37 |
 | Svg | 1,040 | 0 | 0 | 10 |
 | Sh | 863 | 126 | 63 | 6 |
 
@@ -43,27 +43,27 @@ x install datui
 ## 发布
 
 - **最新版本**: `v0.5.0` (2026-12-09)
-- **最近提交**: 2026-12-10
+- **最近提交**: 2026-12-12
 - **Release 含资产**: 17 个
 
 ## 流行度
 
-- **Star**: 140 · **Fork**: 6 · **开放 issue**: 287 · **贡献者**: 4
+- **Star**: 140 · **Fork**: 6 · **开放 issue**: 288 · **贡献者**: 4
 
 ## 累计统计
 
-- **发布数**: 71 · **已合并 PR**: 582 · **开放 PR**: 0 · **已关闭 issue**: 287 · **开放 issue**: 0 · **提交数**: 899
+- **发布数**: 71 · **已合并 PR**: 585 · **开放 PR**: 0 · **已关闭 issue**: 287 · **开放 issue**: 1 · **提交数**: 902
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 16 | 0 | 2 | 0 | 16 |
-| last60d | 2026-10-12 | 9 | 65 | 0 | 8 | 0 | 61 |
-| 90d | 2026-09-12 | 17 | 489 | 0 | 278 | 0 | 477 |
-| last180d | 2026-06-14 | 21 | 543 | 0 | 280 | 0 | 553 |
-| 360d | 2025-12-16 | 71 | 582 | 0 | 287 | 0 | 898 |
-| last720d | 2024-12-21 | 71 | 582 | 0 | 287 | 0 | 899 |
+| 30d | 2026-11-12 | 1 | 19 | 0 | 2 | 1 | 19 |
+| last60d | 2026-10-13 | 9 | 65 | 0 | 8 | 1 | 64 |
+| 90d | 2026-09-13 | 17 | 487 | 0 | 276 | 1 | 480 |
+| last180d | 2026-06-15 | 21 | 546 | 0 | 280 | 1 | 556 |
+| 360d | 2025-12-17 | 71 | 585 | 0 | 287 | 1 | 901 |
+| last720d | 2024-12-22 | 71 | 585 | 0 | 287 | 1 | 902 |
 
 ## Release 资产
 
@@ -87,10 +87,6 @@ x install datui
 | [SHA256SUMS](https://github.com/derekwisong/datui/releases/download/v0.5.0/SHA256SUMS) | 1.5 KiB | `other` |
 | [SHA256SUMS.sigstore.json](https://github.com/derekwisong/datui/releases/download/v0.5.0/SHA256SUMS.sigstore.json) | 10.0 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/datui) 上共有 **2** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
-
 ## 改进这些数据
 
 datui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `datui` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -100,4 +96,4 @@ datui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T15:34:23Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T16:34:39Z._
