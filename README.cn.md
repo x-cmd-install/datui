@@ -32,7 +32,7 @@ x install datui
 
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Vulnerabilities** (4/10) — 6 existing vulnerabilities detected
+- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
 ## 源代码
 
@@ -58,12 +58,12 @@ x install datui
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 19 | 0 | 2 | 1 | 19 |
-| last60d | 2026-10-14 | 9 | 58 | 0 | 7 | 1 | 46 |
-| 90d | 2026-09-14 | 17 | 472 | 0 | 275 | 1 | 412 |
-| last180d | 2026-06-16 | 21 | 546 | 0 | 280 | 1 | 556 |
-| 360d | 2025-12-18 | 71 | 585 | 0 | 287 | 1 | 901 |
-| last720d | 2024-12-23 | 71 | 585 | 0 | 287 | 1 | 902 |
+| 30d | 2026-11-14 | 1 | 19 | 0 | 2 | 1 | 19 |
+| last60d | 2026-10-15 | 7 | 54 | 0 | 7 | 1 | 46 |
+| 90d | 2026-09-15 | 17 | 465 | 0 | 272 | 1 | 412 |
+| last180d | 2026-06-17 | 21 | 546 | 0 | 280 | 1 | 556 |
+| 360d | 2025-12-19 | 71 | 585 | 0 | 287 | 1 | 901 |
+| last720d | 2024-12-24 | 71 | 585 | 0 | 287 | 1 | 902 |
 
 ## Release 资产
 
@@ -96,4 +96,4 @@ datui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T14:39:28Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T14:44:21Z._

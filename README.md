@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Vulnerabilities** (4/10) — 6 existing vulnerabilities detected
+- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
 ## Source
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 19 | 0 | 2 | 1 | 19 |
-| last60d | 2026-10-14 | 9 | 58 | 0 | 7 | 1 | 46 |
-| 90d | 2026-09-14 | 17 | 472 | 0 | 275 | 1 | 412 |
-| last180d | 2026-06-16 | 21 | 546 | 0 | 280 | 1 | 556 |
-| 360d | 2025-12-18 | 71 | 585 | 0 | 287 | 1 | 901 |
-| last720d | 2024-12-23 | 71 | 585 | 0 | 287 | 1 | 902 |
+| 30d | 2026-11-14 | 1 | 19 | 0 | 2 | 1 | 19 |
+| last60d | 2026-10-15 | 7 | 54 | 0 | 7 | 1 | 46 |
+| 90d | 2026-09-15 | 17 | 465 | 0 | 272 | 1 | 412 |
+| last180d | 2026-06-17 | 21 | 546 | 0 | 280 | 1 | 556 |
+| 360d | 2025-12-19 | 71 | 585 | 0 | 287 | 1 | 901 |
+| last720d | 2024-12-24 | 71 | 585 | 0 | 287 | 1 | 902 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for datui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:39:27Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:44:20Z._
