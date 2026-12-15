@@ -14,11 +14,11 @@ x install datui
 
 ## Code insight
 
-Total: **346,208** lines of code across **675** files in the top 5 languages.
+Total: **346,261** lines of code across **675** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 324,022 | 9,973 | 20,687 | 595 |
+| Rust | 324,075 | 9,978 | 20,689 | 595 |
 | Toml | 10,676 | 338 | 783 | 27 |
 | Python | 8,847 | 386 | 1,353 | 37 |
 | Svg | 1,040 | 0 | 0 | 10 |
@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
+- **Vulnerabilities** (4/10) — 6 existing vulnerabilities detected
 
 ## Source
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.5.0` (2026-12-09)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-15
 - **Assets in release**: 17
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 71 · **Merged PRs**: 585 · **Open PRs**: 0 · **Closed issues**: 287 · **Open issues**: 1 · **Commits**: 902
+- **Releases**: 71 · **Merged PRs**: 587 · **Open PRs**: 0 · **Closed issues**: 288 · **Open issues**: 0 · **Commits**: 904
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 19 | 0 | 2 | 1 | 19 |
-| last60d | 2026-10-15 | 7 | 54 | 0 | 7 | 1 | 46 |
-| 90d | 2026-09-15 | 17 | 465 | 0 | 272 | 1 | 412 |
-| last180d | 2026-06-17 | 21 | 546 | 0 | 280 | 1 | 556 |
-| 360d | 2025-12-19 | 71 | 585 | 0 | 287 | 1 | 901 |
-| last720d | 2024-12-24 | 71 | 585 | 0 | 287 | 1 | 902 |
+| 30d | 2026-11-15 | 1 | 21 | 0 | 3 | 0 | 21 |
+| last60d | 2026-10-16 | 5 | 52 | 0 | 8 | 0 | 48 |
+| 90d | 2026-09-16 | 17 | 451 | 0 | 263 | 0 | 414 |
+| last180d | 2026-06-18 | 21 | 548 | 0 | 281 | 0 | 558 |
+| 360d | 2025-12-20 | 71 | 587 | 0 | 288 | 0 | 903 |
+| last720d | 2024-12-25 | 71 | 587 | 0 | 288 | 0 | 904 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for datui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:44:20Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:14:08Z._
