@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 21 | 0 | 2 | 1 | 21 |
-| last60d | 2026-10-18 | 4 | 51 | 0 | 8 | 1 | 48 |
-| 90d | 2026-09-18 | 17 | 420 | 0 | 255 | 1 | 414 |
-| last180d | 2026-06-20 | 21 | 548 | 0 | 281 | 1 | 558 |
-| 360d | 2025-12-22 | 71 | 587 | 0 | 288 | 1 | 903 |
-| last720d | 2024-12-27 | 71 | 587 | 0 | 288 | 1 | 904 |
+| 30d | 2026-11-18 | 1 | 21 | 0 | 2 | 1 | 21 |
+| last60d | 2026-10-19 | 4 | 49 | 0 | 8 | 1 | 48 |
+| 90d | 2026-09-19 | 17 | 414 | 0 | 252 | 1 | 414 |
+| last180d | 2026-06-21 | 21 | 548 | 0 | 281 | 1 | 558 |
+| 360d | 2025-12-23 | 71 | 587 | 0 | 288 | 1 | 903 |
+| last720d | 2024-12-28 | 71 | 587 | 0 | 288 | 1 | 904 |
 
 ## Release assets
 
@@ -87,6 +87,10 @@ Lowest-scoring checks:
 | [SHA256SUMS](https://github.com/derekwisong/datui/releases/download/v0.5.0/SHA256SUMS) | 1.5 KiB | `other` |
 | [SHA256SUMS.sigstore.json](https://github.com/derekwisong/datui/releases/download/v0.5.0/SHA256SUMS.sigstore.json) | 10.0 KiB | `other` |
 
+## Distribution status
+
+Reported by **2** distros on [repology.org](https://repology.org/project/datui). **2** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for datui lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `datui` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +100,4 @@ Install metadata for datui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T06:40:12Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:42:57Z._
