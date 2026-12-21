@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 71 · **Merged PRs**: 587 · **Open PRs**: 0 · **Closed issues**: 288 · **Open issues**: 1 · **Commits**: 904
+- **Releases**: 71 · **Merged PRs**: 587 · **Open PRs**: 0 · **Closed issues**: 289 · **Open issues**: 0 · **Commits**: 904
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 21 | 0 | 2 | 1 | 20 |
-| last60d | 2026-10-21 | 3 | 48 | 0 | 7 | 1 | 24 |
-| 90d | 2026-09-21 | 17 | 397 | 0 | 239 | 1 | 360 |
-| last180d | 2026-06-23 | 21 | 548 | 0 | 281 | 1 | 558 |
-| 360d | 2025-12-25 | 71 | 587 | 0 | 288 | 1 | 903 |
-| last720d | 2024-12-30 | 71 | 587 | 0 | 288 | 1 | 904 |
+| 30d | 2026-11-21 | 1 | 21 | 0 | 3 | 0 | 20 |
+| last60d | 2026-10-22 | 3 | 47 | 0 | 8 | 0 | 24 |
+| 90d | 2026-09-22 | 17 | 393 | 0 | 236 | 0 | 360 |
+| last180d | 2026-06-24 | 21 | 548 | 0 | 282 | 0 | 558 |
+| 360d | 2025-12-26 | 71 | 587 | 0 | 289 | 0 | 903 |
+| last720d | 2024-12-31 | 71 | 587 | 0 | 289 | 0 | 904 |
 
 ## Release assets
 
@@ -87,6 +87,10 @@ Lowest-scoring checks:
 | [SHA256SUMS](https://github.com/derekwisong/datui/releases/download/v0.5.0/SHA256SUMS) | 1.5 KiB | `other` |
 | [SHA256SUMS.sigstore.json](https://github.com/derekwisong/datui/releases/download/v0.5.0/SHA256SUMS.sigstore.json) | 10.0 KiB | `other` |
 
+## Distribution status
+
+Reported by **2** distros on [repology.org](https://repology.org/project/datui). **2** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for datui lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `datui` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +100,4 @@ Install metadata for datui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:27:40Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:00:28Z._
