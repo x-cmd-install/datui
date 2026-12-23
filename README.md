@@ -48,12 +48,12 @@ Total: **346,261** lines of code across **675** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 21 | 12 | 3 | 0 | 20 |
-| last60d | 2026-10-23 | 3 | 38 | 12 | 6 | 0 | 24 |
-| 90d | 2026-09-23 | 17 | 391 | 12 | 234 | 0 | 360 |
-| last180d | 2026-06-25 | 21 | 548 | 12 | 282 | 0 | 558 |
-| 360d | 2025-12-27 | 71 | 587 | 12 | 289 | 0 | 903 |
-| last720d | 2025-01-01 | 71 | 587 | 12 | 289 | 0 | 904 |
+| 30d | 2026-11-23 | 1 | 21 | 12 | 3 | 0 | 20 |
+| last60d | 2026-10-24 | 3 | 25 | 12 | 5 | 0 | 24 |
+| 90d | 2026-09-24 | 17 | 387 | 12 | 231 | 0 | 360 |
+| last180d | 2026-06-26 | 21 | 548 | 12 | 282 | 0 | 558 |
+| 360d | 2025-12-28 | 71 | 587 | 12 | 289 | 0 | 903 |
+| last720d | 2025-01-02 | 71 | 587 | 12 | 289 | 0 | 904 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for datui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:16:08Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:34:44Z._
