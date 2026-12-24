@@ -24,6 +24,16 @@ Total: **346,261** lines of code across **675** files in the top 5 languages.
 | Svg | 1,040 | 0 | 0 | 10 |
 | Sh | 863 | 126 | 63 | 6 |
 
+## OpenSSF Scorecard
+
+Overall score: **7.4 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Vulnerabilities** (4/10) — 6 existing vulnerabilities detected
+
 ## Source
 
 - **Upstream**: <https://github.com/derekwisong/datui>
@@ -48,12 +58,12 @@ Total: **346,261** lines of code across **675** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 21 | 12 | 3 | 0 | 20 |
-| last60d | 2026-10-24 | 3 | 25 | 12 | 5 | 0 | 24 |
-| 90d | 2026-09-24 | 17 | 387 | 12 | 231 | 0 | 360 |
-| last180d | 2026-06-26 | 21 | 548 | 12 | 282 | 0 | 558 |
-| 360d | 2025-12-28 | 71 | 587 | 12 | 289 | 0 | 903 |
-| last720d | 2025-01-02 | 71 | 587 | 12 | 289 | 0 | 904 |
+| 30d | 2026-11-24 | 1 | 21 | 12 | 3 | 0 | 20 |
+| last60d | 2026-10-25 | 2 | 24 | 12 | 5 | 0 | 24 |
+| 90d | 2026-09-25 | 17 | 382 | 12 | 229 | 0 | 360 |
+| last180d | 2026-06-27 | 21 | 548 | 12 | 282 | 0 | 558 |
+| 360d | 2025-12-29 | 71 | 587 | 12 | 289 | 0 | 903 |
+| last720d | 2025-01-03 | 71 | 587 | 12 | 289 | 0 | 904 |
 
 ## Release assets
 
@@ -86,4 +96,4 @@ Install metadata for datui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:34:44Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:59:06Z._

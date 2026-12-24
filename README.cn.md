@@ -24,6 +24,16 @@ x install datui
 | Svg | 1,040 | 0 | 0 | 10 |
 | Sh | 863 | 126 | 63 | 6 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **7.4 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Vulnerabilities** (4/10) — 6 existing vulnerabilities detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/derekwisong/datui>
@@ -48,12 +58,12 @@ x install datui
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 21 | 12 | 3 | 0 | 20 |
-| last60d | 2026-10-24 | 3 | 25 | 12 | 5 | 0 | 24 |
-| 90d | 2026-09-24 | 17 | 387 | 12 | 231 | 0 | 360 |
-| last180d | 2026-06-26 | 21 | 548 | 12 | 282 | 0 | 558 |
-| 360d | 2025-12-28 | 71 | 587 | 12 | 289 | 0 | 903 |
-| last720d | 2025-01-02 | 71 | 587 | 12 | 289 | 0 | 904 |
+| 30d | 2026-11-24 | 1 | 21 | 12 | 3 | 0 | 20 |
+| last60d | 2026-10-25 | 2 | 24 | 12 | 5 | 0 | 24 |
+| 90d | 2026-09-25 | 17 | 382 | 12 | 229 | 0 | 360 |
+| last180d | 2026-06-27 | 21 | 548 | 12 | 282 | 0 | 558 |
+| 360d | 2025-12-29 | 71 | 587 | 12 | 289 | 0 | 903 |
+| last720d | 2025-01-03 | 71 | 587 | 12 | 289 | 0 | 904 |
 
 ## Release 资产
 
@@ -86,4 +96,4 @@ datui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:34:45Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T06:59:08Z._
