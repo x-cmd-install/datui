@@ -58,12 +58,12 @@ x install datui
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 20 | 14 | 3 | 1 | 20 |
-| last60d | 2026-11-01 | 1 | 22 | 14 | 4 | 1 | 22 |
-| 90d | 2026-10-02 | 17 | 194 | 14 | 75 | 1 | 127 |
-| last180d | 2026-07-04 | 21 | 548 | 14 | 282 | 1 | 558 |
-| 360d | 2026-01-05 | 71 | 587 | 14 | 289 | 1 | 903 |
-| last720d | 2025-01-10 | 71 | 587 | 14 | 289 | 1 | 904 |
+| 30d | 2026-12-02 | 1 | 20 | 14 | 3 | 1 | 20 |
+| last60d | 2026-11-02 | 1 | 22 | 14 | 4 | 1 | 22 |
+| 90d | 2026-10-03 | 17 | 154 | 14 | 31 | 1 | 127 |
+| last180d | 2026-07-05 | 21 | 548 | 14 | 282 | 1 | 558 |
+| 360d | 2026-01-06 | 71 | 587 | 14 | 289 | 1 | 903 |
+| last720d | 2025-01-11 | 71 | 587 | 14 | 289 | 1 | 904 |
 
 ## Release 资产
 
@@ -87,10 +87,6 @@ x install datui
 | [SHA256SUMS](https://github.com/derekwisong/datui/releases/download/v0.5.0/SHA256SUMS) | 1.5 KiB | `other` |
 | [SHA256SUMS.sigstore.json](https://github.com/derekwisong/datui/releases/download/v0.5.0/SHA256SUMS.sigstore.json) | 10.0 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/datui) 上共有 **3** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**0** 个 ⚠️ 使用旧版本。
-
 ## 改进这些数据
 
 datui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `datui` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -100,4 +96,4 @@ datui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:04:21Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:25:00Z._
